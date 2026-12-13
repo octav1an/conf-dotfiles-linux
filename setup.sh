@@ -5,6 +5,7 @@ package_manager () {
     apt install -y "$@"
 }
 
+package_manager git
 package_manager vim
 package_manager fzf
 package_manager tree
