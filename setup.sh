@@ -13,6 +13,7 @@ package_manager bat
 package_manager rsync
 package_manager tmux
 package_manager nmap
+package_manager zoxide
 
 # Setup tmux tpm
 TPM_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/tmux/plugins/tpm"
