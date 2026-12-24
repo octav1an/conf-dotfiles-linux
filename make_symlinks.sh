@@ -32,6 +32,7 @@ DOTFILES_DIR=$HOME/.dotfiles
 configs=( 
   "bashrc-->$HOME/.bashrc"
   "tmux.conf-->$HOME/.tmux.conf"
+  "conf-nvim-->$HOME/.config/nvim"
 )
 
 for pair in "${configs[@]}"
