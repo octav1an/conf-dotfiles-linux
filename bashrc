@@ -1,4 +1,6 @@
 export XDG_CONFIG_HOME="$HOME/.config"
+export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
+export EDITOR=nvim
 
 # If not running interactively, don't do anything
 case $- in
