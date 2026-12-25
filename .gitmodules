@@ -3,4 +3,4 @@
 	url = https://github.com/octav1an/conf-common.git
 [submodule "conf-nvim"]
 	path = conf-nvim
-	url = git@github.com:octav1an/conf-nvim.git
+	url = https://github.com:octav1an/conf-nvim.git
